@@ -70,8 +70,6 @@ Cinq métiers, une seule idée : rendre la technologie utilisable sur le terrain
 **Données**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 **Qualité**
@@ -94,7 +92,6 @@ Cinq métiers, une seule idée : rendre la technologie utilisable sur le terrain
 ## 🔭 En ce moment
 
 - Architecture **API-first** : Symfony + API Platform + Vue 3
-- Passage progressif vers l'écosystème **Python / Django**
 - Auto-hébergement : Mailcow, Matrix, tunnels Cloudflare
 - Des **agents IA** branchés sur mes propres process métier
 - Qualité : analyse statique stricte et tests automatisés à chaque modification
